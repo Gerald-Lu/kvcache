@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+transformers==4.46.3
+accelerate==1.1.1
+safetensors
+sentencepiece
+huggingface_hub>=0.26
+pyyaml
+numpy<2.1
+scipy
+rouge==1.0.1
+thefuzz==0.22.1
+rapidfuzz
+tqdm
