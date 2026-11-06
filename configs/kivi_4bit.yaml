@@ -1,0 +1,2 @@
+policy: kivi
+policy_args: {bits: 4, group: 32, residual: 128}
