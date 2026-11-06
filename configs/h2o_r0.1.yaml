@@ -1,0 +1,2 @@
+policy: h2o
+policy_args: {budget_ratio: 0.1, recent_frac: 0.5}
