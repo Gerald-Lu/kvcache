@@ -1,0 +1,15 @@
+max_len: 7500
+model: NousResearch/Meta-Llama-3-8B-Instruct
+n_per_task: 50
+name: h2o_r0.2
+policy: h2o
+policy_args:
+  budget_ratio: 0.2
+  recent_frac: 0.5
+tasks:
+- qasper
+- hotpotqa
+- gov_report
+- trec
+- passage_retrieval_en
+- lcc

@@ -1,0 +1,13 @@
+max_len: 7500
+model: NousResearch/Meta-Llama-3-8B-Instruct
+n_per_task: 50
+name: full
+policy: full
+policy_args: {}
+tasks:
+- qasper
+- hotpotqa
+- gov_report
+- trec
+- passage_retrieval_en
+- lcc
