@@ -1,0 +1,2 @@
+policy: tiered
+policy_args: {budget_ratio: 0.2, sinks: 4, recent: 128, quant_share: 0.5, quant_bits: 4, num_slots: 16, merge: true, log_bias: true, score: router, router_path: checkpoints/router_l8.pt}
