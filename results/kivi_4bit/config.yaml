@@ -1,0 +1,17 @@
+max_len: 7500
+model: NousResearch/Meta-Llama-3-8B-Instruct
+model_revision: 53346005fb0ef11d3b6a83b12c895cca40156b6c
+n_per_task: 50
+name: kivi_4bit
+policy: kivi
+policy_args:
+  bits: 4
+  group: 32
+  residual: 128
+tasks:
+- qasper
+- hotpotqa
+- gov_report
+- trec
+- passage_retrieval_en
+- lcc
