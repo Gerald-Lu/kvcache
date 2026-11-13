@@ -1,0 +1,23 @@
+max_len: 7500
+model: NousResearch/Meta-Llama-3-8B-Instruct
+n_per_task: 50
+name: tiered_r0.2_B16_router
+policy: tiered
+policy_args:
+  budget_ratio: 0.2
+  log_bias: true
+  merge: true
+  num_slots: 16
+  quant_bits: 4
+  quant_share: 0.5
+  recent: 128
+  router_path: checkpoints/router_l8.pt
+  score: router
+  sinks: 4
+tasks:
+- qasper
+- hotpotqa
+- gov_report
+- trec
+- passage_retrieval_en
+- lcc
