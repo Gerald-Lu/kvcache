@@ -1,0 +1,2 @@
+policy: streaming
+policy_args: {budget_ratio: 0.34, sinks: 4}
