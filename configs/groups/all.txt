@@ -1,0 +1,17 @@
+full
+h2o_r0.2
+tiered_r0.2_B16_nobias
+streaming_r0.1
+streaming_r0.2
+tiered_r0.2_evict
+kivi_4bit
+tiered_r0.2_B1
+kivi_2bit
+tiered_r0.2_B16
+h2o_r0.1
+tiered_r0.2_noquant
+tiered_r0.1_B16
+tiered_r0.34_B16
+h2o_r0.34
+streaming_r0.34
+tiered_r0.2_B16_router
