@@ -1,0 +1,1 @@
+Our CS 7650 Team 22 project. We compress the KV cache of Llama-3-8B-Instruct (16-bit anchors, a 4-bit tier and merged summary slots) and compare it with StreamingLLM, H2O and KIVI on six LongBench tasks. To reproduce results, run bash setup.sh, then bash slurm/submit.sh all.
